@@ -1,0 +1,9 @@
+project: savantenvs/io
+target: io-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/io-parse/testsuite
+cmds:
+  - cmd: /mayhem/build/mayhem/bin/io_parse
+    libfuzzer: true
+    timeout: 10

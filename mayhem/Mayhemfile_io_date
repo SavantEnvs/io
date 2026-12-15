@@ -1,0 +1,9 @@
+project: savantenvs/io
+target: io-date
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/io-date/testsuite
+cmds:
+  - cmd: /mayhem/build/mayhem/bin/io_date
+    libfuzzer: true
+    timeout: 10

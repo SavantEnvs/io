@@ -1,0 +1,9 @@
+project: savantenvs/io
+target: io-bigint
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/io-bigint/testsuite
+cmds:
+  - cmd: /mayhem/build/mayhem/bin/io_bigint
+    libfuzzer: true
+    timeout: 10

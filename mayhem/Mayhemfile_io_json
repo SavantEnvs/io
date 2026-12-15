@@ -1,0 +1,9 @@
+project: savantenvs/io
+target: io-json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/io-json/testsuite
+cmds:
+  - cmd: /mayhem/build/mayhem/bin/io_json
+    libfuzzer: true
+    timeout: 10
